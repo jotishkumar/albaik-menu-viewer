@@ -1,0 +1,21 @@
+{
+  "Broasted Chicken": [
+    {"name": "2 Piece Broasted Meal", "price": "SAR 12"},
+    {"name": "4 Piece Broasted Meal", "price": "SAR 22"},
+    {"name": "6 Piece Broasted Meal", "price": "SAR 30"}
+  ],
+  "Sandwiches": [
+    {"name": "Chicken Sandwich", "price": "SAR 8"},
+    {"name": "Spicy Chicken Sandwich", "price": "SAR 9"},
+    {"name": "Fish Sandwich", "price": "SAR 10"}
+  ],
+  "Sides": [
+    {"name": "French Fries (Regular)", "price": "SAR 6"},
+    {"name": "Garlic Sauce", "price": "SAR 2"},
+    {"name": "Coleslaw", "price": "SAR 5"}
+  ],
+  "Beverages": [
+    {"name": "Soft Drink (Regular)", "price": "SAR 4"},
+    {"name": "Soft Drink (Large)", "price": "SAR 6"}
+  ]
+}
